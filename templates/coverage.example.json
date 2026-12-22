@@ -1,0 +1,11 @@
+{
+  "organization": "https://dev.azure.com/your-organization",
+  "project": "your-project",
+  "repositoryId": "your-repository-id",
+  "checkout": "C:\\path\\to\\your\\checkout",
+  "pipelineId": 1,
+  "sourceRoot": "path/to/source/",
+  "reportRoot": "/path/in/coverage/report/",
+  "testStep": "your-test-step-name",
+  "publishStep": "your-coverage-publish-step-name"
+}

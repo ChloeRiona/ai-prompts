@@ -1,0 +1,5 @@
+# Local review context and reports may contain confidential information.
+/repositories/
+/reports/
+.env
+.env.*
